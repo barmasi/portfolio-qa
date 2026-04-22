@@ -32,6 +32,6 @@ Foram realizados testes cobrindo:
 - Spotify Web (produção)
 - Navegador web
 
-## 👨‍💻 Autor
+##  Autor
 Guilherme Barbosa  
-Focado em transição para QA (Quality Assurance)
+QA (Quality Assurance)
